@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoBrowse - TUI Web Browser for Linux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Browse the Web in Your Terminal</h1>
+            <p>NeoBrowse is a powerful terminal-based browser with a TUI interface, built with Node.js and Blessed. Experience the web in a completely new way, directly from your Linux terminal.</p>
+            
+            <div class="demo-container">
+                <div class="terminal-bar">
+                    <div class="terminal-button close"></div>
+                    <div class="terminal-button minimize"></div>
+                    <div class="terminal-button maximize"></div>
+                    <div class="terminal-title">NeoBrowse Demo</div>
+                </div>
+                <div class="demo-content">
+                  <video controls>
+                    <source src="https://hc-cdn.hel1.your-objectstorage.com/s/v3/79ff42c7bf37fbf594c59f9534f2a2def9dd017d_neobrowse_demo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>TUI Interface</h3>
+                    <p>Full text-based user interface with intuitive keyboard navigation for efficient browsing without a mouse.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Fast Rendering</h3>
+                    <p>Quick loading of simplified HTML content optimized for terminal viewing without unnecessary clutter.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Tab Support</h3>
+                    <p>Open multiple websites simultaneously with tab support, just like traditional graphical browsers.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Integrated URL Bar</h3>
+                    <p>Search the web or enter URLs directly, with support for local file browsing as well.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Bookmarks & History</h3>
+                    <p>Save your favorite sites and keep track of your browsing history for quick access later.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Linux Optimized</h3>
+                    <p>Built specifically for Linux systems with optimal performance and compatibility in mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="install" id="install">
+        <div class="container">
+            <h2 class="section-title">Install NeoBrowse</h2>
+            <p>Get started with NeoBrowse using Docker (Linux only)</p>
+            
+            <div class="code-block">
+                <code>docker pull arunchess/neobrowse:latest && \
+docker run -it --rm --network=host -u $(id -u):$(id -g) -v "$HOME:$HOME" -e "HOME=$HOME" arunchess/neobrowse</code>
+            </div>
+            
+            <div class="note">
+                <p><strong>Note:</strong> NeoBrowse is primarily designed for working with Linux systems. You will face issues when trying to run it on other operating systems, so if you are on another OS please use the demo video for reference instead of attempting to run it directly.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
